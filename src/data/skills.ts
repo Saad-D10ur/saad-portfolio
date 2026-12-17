@@ -29,10 +29,10 @@ export const skillCategories: SkillCategory[] = [
   {
     id: 'programming',
     title: 'Programming',
-    note: 'Languages I write code in.',
+    note: 'Languages I am learning or have used in my projects.',
     skills: [
-      { name: 'Python', status: 'used' },
-      { name: 'TypeScript', status: 'used' },
+      { name: 'Python', status: 'learning' },
+      { name: 'TypeScript', status: 'learning' },
     ],
   },
   {
